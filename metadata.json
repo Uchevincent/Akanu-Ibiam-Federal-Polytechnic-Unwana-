@@ -1,0 +1,7 @@
+{
+  "name": "Akanu Ibiam Poly - Computer Science Dept",
+  "description": "Official website for the Department of Computer Science, Akanu Ibiam Federal Polytechnic, Unwana. Modern, tech-forward, and student-focused.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
